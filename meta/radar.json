@@ -29,7 +29,7 @@
  "campoDesde": "2026-12-02",
  "campoError": null,
  "campo": {
-  "mazos": 691,
+  "mazos": 652,
   "fuente": "https://mtgtop8.com/format?f=MO&meta=54",
   "arquetipos": [
    {
@@ -38,7 +38,7 @@
    },
    {
     "n": "Rakdos Aggro",
-    "pct": 9
+    "pct": 10
    },
    {
     "n": "Affinity",
@@ -50,7 +50,7 @@
    },
    {
     "n": "Blink",
-    "pct": 3
+    "pct": 4
    },
    {
     "n": "4/5c Aggro",
@@ -66,15 +66,11 @@
    },
    {
     "n": "Mono Black Aggro",
-    "pct": 0.4
+    "pct": 0.5
    },
    {
     "n": "Simic Birthing Ritual",
-    "pct": 0.4
-   },
-   {
-    "n": "Weenie White",
-    "pct": 0.3
+    "pct": 0.5
    },
    {
     "n": "Death's Shadow",
@@ -85,32 +81,32 @@
     "pct": 0.3
    },
    {
-    "n": "Martyr Life",
-    "pct": 0.1
-   },
-   {
     "n": "Jund",
-    "pct": 0.1
+    "pct": 0.2
    },
    {
     "n": "Cascade Crash",
-    "pct": 0.1
+    "pct": 0.2
    },
    {
     "n": "Merfolk",
-    "pct": 0.1
+    "pct": 0.2
    },
    {
     "n": "Mono Green Aggro",
-    "pct": 0.1
+    "pct": 0.2
+   },
+   {
+    "n": "Weenie White",
+    "pct": 0.2
    },
    {
     "n": "Eldrazi Aggro",
-    "pct": 0.1
+    "pct": 0.2
    },
    {
     "n": "Other - Aggro",
-    "pct": 0.4
+    "pct": 0.5
    },
    {
     "n": "UW Control",
@@ -134,11 +130,11 @@
    },
    {
     "n": "Mono Black Control",
-    "pct": 0.7
+    "pct": 0.8
    },
    {
     "n": "Boros Ponza",
-    "pct": 0.4
+    "pct": 0.5
    },
    {
     "n": "Grixis Control",
@@ -150,15 +146,15 @@
    },
    {
     "n": "4/5c Control",
-    "pct": 0.1
+    "pct": 0.2
    },
    {
     "n": "UR Control",
-    "pct": 0.1
+    "pct": 0.2
    },
    {
     "n": "Other - Control",
-    "pct": 1
+    "pct": 0.8
    },
    {
     "n": "Broodscale Bloodchief",
@@ -174,7 +170,7 @@
    },
    {
     "n": "Creatures Toolbox",
-    "pct": 3
+    "pct": 4
    },
    {
     "n": "Instant Reanimator",
@@ -194,27 +190,23 @@
    },
    {
     "n": "Cosmogoyf",
-    "pct": 0.7
+    "pct": 0.8
    },
    {
     "n": "Landless",
-    "pct": 0.7
+    "pct": 0.8
    },
    {
     "n": "CopyCat",
-    "pct": 0.7
+    "pct": 0.8
    },
    {
     "n": "Creativity",
-    "pct": 0.4
+    "pct": 0.5
    },
    {
     "n": "Dredge",
-    "pct": 0.4
-   },
-   {
-    "n": "Twin Exarch",
-    "pct": 0.3
+    "pct": 0.5
    },
    {
     "n": "Valakut",
@@ -222,19 +214,23 @@
    },
    {
     "n": "UB Mill",
-    "pct": 0.1
+    "pct": 0.2
+   },
+   {
+    "n": "Twin Exarch",
+    "pct": 0.2
    },
    {
     "n": "Hammer Time",
-    "pct": 0.1
+    "pct": 0.2
    },
    {
     "n": "Shifting Woodland",
-    "pct": 0.1
+    "pct": 0.2
    },
    {
     "n": "Other - Combo",
-    "pct": 1
+    "pct": 0.9
    }
   ]
  },
@@ -663,8 +659,8 @@
     "campo": {
      "global": "UR Aggro",
      "pct": 5,
-     "pctPrev": 6,
-     "delta": -1
+     "pctPrev": 5,
+     "delta": 0
     },
     "w": 2,
     "l": 3,
@@ -683,8 +679,8 @@
     "campo": {
      "global": "Dimir Control",
      "pct": 3,
-     "pctPrev": 2,
-     "delta": 1
+     "pctPrev": 3,
+     "delta": 0
     },
     "w": 1,
     "l": 3,
@@ -695,16 +691,16 @@
   {
    "nivel": "nuevo",
    "mazo": "Rakdos Aggro",
-   "titular": "Rakdos Aggro: 9% del metajuego global y nunca te lo has cruzado",
+   "titular": "Rakdos Aggro: 10% del metajuego global y nunca te lo has cruzado",
    "porQue": "Existe fuera con peso real. Si aparece en la liga, hoy irías a ciegas.",
    "datos": {
     "frecLiga": 0,
     "deltaLiga": null,
     "campo": {
      "global": "Rakdos Aggro",
-     "pct": 9,
-     "pctPrev": 10,
-     "delta": -1
+     "pct": 10,
+     "pctPrev": 9,
+     "delta": 1
     },
     "w": 0,
     "l": 0,
@@ -734,16 +730,16 @@
   },
   {
    "nivel": "nuevo",
-   "mazo": "4/5c Aggro",
-   "titular": "4/5c Aggro: 3% del metajuego global y nunca te lo has cruzado",
+   "mazo": "Creatures Toolbox",
+   "titular": "Creatures Toolbox: 4% del metajuego global y nunca te lo has cruzado",
    "porQue": "Existe fuera con peso real. Si aparece en la liga, hoy irías a ciegas.",
    "datos": {
     "frecLiga": 0,
     "deltaLiga": null,
     "campo": {
-     "global": "4/5c Aggro",
-     "pct": 3,
-     "pctPrev": 2,
+     "global": "Creatures Toolbox",
+     "pct": 4,
+     "pctPrev": 3,
      "delta": 1
     },
     "w": 0,
@@ -754,14 +750,14 @@
   },
   {
    "nivel": "nuevo",
-   "mazo": "Creatures Toolbox",
-   "titular": "Creatures Toolbox: 3% del metajuego global y nunca te lo has cruzado",
+   "mazo": "4/5c Aggro",
+   "titular": "4/5c Aggro: 3% del metajuego global y nunca te lo has cruzado",
    "porQue": "Existe fuera con peso real. Si aparece en la liga, hoy irías a ciegas.",
    "datos": {
     "frecLiga": 0,
     "deltaLiga": null,
     "campo": {
-     "global": "Creatures Toolbox",
+     "global": "4/5c Aggro",
      "pct": 3,
      "pctPrev": 3,
      "delta": 0
