@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30",
+ "generado": "2026-12-02",
  "comoFunciona": "Cruza el metajuego global de Modern (mtgtop8), la frecuencia con la que Fer se cruza cada mazo en SUS partidas (registro.csv, solo suyas desde el 15-sep-2026) y su récord con la lista que juega (solo las partidas con la Stock, como el resto del dashboard desde el 16-sep-2026). Si algo sube y el récord es malo, salta la alarma. Lo que NO hace: decidir qué carta responde a qué mazo — eso sale del brainstorm con /mtg-expert. El radar dice cuándo hace falta uno y por qué.",
  "umbrales": {
   "winrateMalo": 45,
@@ -21,23 +21,23 @@
   "cadenciaDias": 4,
   "ultimo": "2026-09-06",
   "proximo": "2026-09-10",
-  "diasDesde": 85,
+  "diasDesde": 87,
   "toca": true
  },
  "hayComparacionCampo": true,
  "campoFresco": true,
- "campoDesde": "2026-11-30",
+ "campoDesde": "2026-12-02",
  "campoError": null,
  "campo": {
-  "mazos": 658,
+  "mazos": 691,
   "fuente": "https://mtgtop8.com/format?f=MO&meta=54",
   "arquetipos": [
    {
-    "n": "Rakdos Aggro",
+    "n": "Boros Aggro",
     "pct": 10
    },
    {
-    "n": "Boros Aggro",
+    "n": "Rakdos Aggro",
     "pct": 9
    },
    {
@@ -46,38 +46,38 @@
    },
    {
     "n": "UR Aggro",
-    "pct": 6
+    "pct": 5
    },
    {
     "n": "Blink",
     "pct": 3
    },
    {
-    "n": "Jeskai Aggro",
+    "n": "4/5c Aggro",
     "pct": 3
    },
    {
-    "n": "4/5c Aggro",
+    "n": "Jeskai Aggro",
     "pct": 2
    },
    {
     "n": "Red Deck Wins",
-    "pct": 0.8
-   },
-   {
-    "n": "Weenie White",
-    "pct": 0.5
+    "pct": 0.6
    },
    {
     "n": "Mono Black Aggro",
-    "pct": 0.5
-   },
-   {
-    "n": "Death's Shadow",
-    "pct": 0.3
+    "pct": 0.4
    },
    {
     "n": "Simic Birthing Ritual",
+    "pct": 0.4
+   },
+   {
+    "n": "Weenie White",
+    "pct": 0.3
+   },
+   {
+    "n": "Death's Shadow",
     "pct": 0.3
    },
    {
@@ -86,31 +86,31 @@
    },
    {
     "n": "Martyr Life",
-    "pct": 0.2
+    "pct": 0.1
    },
    {
     "n": "Jund",
-    "pct": 0.2
+    "pct": 0.1
    },
    {
     "n": "Cascade Crash",
-    "pct": 0.2
+    "pct": 0.1
    },
    {
     "n": "Merfolk",
-    "pct": 0.2
+    "pct": 0.1
    },
    {
     "n": "Mono Green Aggro",
-    "pct": 0.2
+    "pct": 0.1
    },
    {
     "n": "Eldrazi Aggro",
-    "pct": 0.2
+    "pct": 0.1
    },
    {
     "n": "Other - Aggro",
-    "pct": 0.5
+    "pct": 0.4
    },
    {
     "n": "UW Control",
@@ -122,6 +122,10 @@
    },
    {
     "n": "Dimir Control",
+    "pct": 3
+   },
+   {
+    "n": "Esper Control",
     "pct": 2
    },
    {
@@ -129,16 +133,12 @@
     "pct": 1
    },
    {
-    "n": "Esper Control",
-    "pct": 1
-   },
-   {
     "n": "Mono Black Control",
-    "pct": 0.6
+    "pct": 0.7
    },
    {
     "n": "Boros Ponza",
-    "pct": 0.5
+    "pct": 0.4
    },
    {
     "n": "Grixis Control",
@@ -149,12 +149,12 @@
     "pct": 0.3
    },
    {
-    "n": "Jeskai Control",
-    "pct": 0.2
+    "n": "4/5c Control",
+    "pct": 0.1
    },
    {
-    "n": "4/5c Control",
-    "pct": 0.2
+    "n": "UR Control",
+    "pct": 0.1
    },
    {
     "n": "Other - Control",
@@ -173,11 +173,11 @@
     "pct": 5
    },
    {
-    "n": "Instant Reanimator",
+    "n": "Creatures Toolbox",
     "pct": 3
    },
    {
-    "n": "Creatures Toolbox",
+    "n": "Instant Reanimator",
     "pct": 3
    },
    {
@@ -193,48 +193,48 @@
     "pct": 2
    },
    {
-    "n": "Landless",
-    "pct": 0.9
+    "n": "Cosmogoyf",
+    "pct": 0.7
    },
    {
-    "n": "Cosmogoyf",
-    "pct": 0.8
+    "n": "Landless",
+    "pct": 0.7
    },
    {
     "n": "CopyCat",
-    "pct": 0.8
-   },
-   {
-    "n": "Dredge",
-    "pct": 0.5
+    "pct": 0.7
    },
    {
     "n": "Creativity",
-    "pct": 0.5
+    "pct": 0.4
+   },
+   {
+    "n": "Dredge",
+    "pct": 0.4
    },
    {
     "n": "Twin Exarch",
     "pct": 0.3
    },
    {
+    "n": "Valakut",
+    "pct": 0.3
+   },
+   {
     "n": "UB Mill",
-    "pct": 0.2
+    "pct": 0.1
    },
    {
     "n": "Hammer Time",
-    "pct": 0.2
-   },
-   {
-    "n": "Valakut",
-    "pct": 0.2
+    "pct": 0.1
    },
    {
     "n": "Shifting Woodland",
-    "pct": 0.2
+    "pct": 0.1
    },
    {
     "n": "Other - Combo",
-    "pct": 0.9
+    "pct": 1
    }
   ]
  },
@@ -623,8 +623,8 @@
     "campo": {
      "global": "Instant Reanimator",
      "pct": 3,
-     "pctPrev": 4,
-     "delta": -1
+     "pctPrev": 3,
+     "delta": 0
     },
     "w": 2,
     "l": 5,
@@ -662,9 +662,9 @@
     "deltaLiga": 2.4,
     "campo": {
      "global": "UR Aggro",
-     "pct": 6,
+     "pct": 5,
      "pctPrev": 6,
-     "delta": 0
+     "delta": -1
     },
     "w": 2,
     "l": 3,
@@ -682,9 +682,9 @@
     "deltaLiga": 0,
     "campo": {
      "global": "Dimir Control",
-     "pct": 2,
+     "pct": 3,
      "pctPrev": 2,
-     "delta": 0
+     "delta": 1
     },
     "w": 1,
     "l": 3,
@@ -695,16 +695,16 @@
   {
    "nivel": "nuevo",
    "mazo": "Rakdos Aggro",
-   "titular": "Rakdos Aggro: 10% del metajuego global y nunca te lo has cruzado",
+   "titular": "Rakdos Aggro: 9% del metajuego global y nunca te lo has cruzado",
    "porQue": "Existe fuera con peso real. Si aparece en la liga, hoy irías a ciegas.",
    "datos": {
     "frecLiga": 0,
     "deltaLiga": null,
     "campo": {
      "global": "Rakdos Aggro",
-     "pct": 10,
+     "pct": 9,
      "pctPrev": 10,
-     "delta": 0
+     "delta": -1
     },
     "w": 0,
     "l": 0,
@@ -734,14 +734,14 @@
   },
   {
    "nivel": "nuevo",
-   "mazo": "Jeskai Aggro",
-   "titular": "Jeskai Aggro: 3% del metajuego global y nunca te lo has cruzado",
+   "mazo": "4/5c Aggro",
+   "titular": "4/5c Aggro: 3% del metajuego global y nunca te lo has cruzado",
    "porQue": "Existe fuera con peso real. Si aparece en la liga, hoy irías a ciegas.",
    "datos": {
     "frecLiga": 0,
     "deltaLiga": null,
     "campo": {
-     "global": "Jeskai Aggro",
+     "global": "4/5c Aggro",
      "pct": 3,
      "pctPrev": 2,
      "delta": 1
