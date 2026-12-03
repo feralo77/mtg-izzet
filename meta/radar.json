@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02",
+ "generado": "2026-12-03",
  "comoFunciona": "Cruza el metajuego global de Modern (mtgtop8), la frecuencia con la que Fer se cruza cada mazo en SUS partidas (registro.csv, solo suyas desde el 15-sep-2026) y su récord con la lista que juega (solo las partidas con la Stock, como el resto del dashboard desde el 16-sep-2026). Si algo sube y el récord es malo, salta la alarma. Lo que NO hace: decidir qué carta responde a qué mazo — eso sale del brainstorm con /mtg-expert. El radar dice cuándo hace falta uno y por qué.",
  "umbrales": {
   "winrateMalo": 45,
@@ -21,24 +21,24 @@
   "cadenciaDias": 4,
   "ultimo": "2026-09-06",
   "proximo": "2026-09-10",
-  "diasDesde": 87,
+  "diasDesde": 88,
   "toca": true
  },
  "hayComparacionCampo": true,
  "campoFresco": true,
- "campoDesde": "2026-12-02",
+ "campoDesde": "2026-12-03",
  "campoError": null,
  "campo": {
-  "mazos": 652,
+  "mazos": 662,
   "fuente": "https://mtgtop8.com/format?f=MO&meta=54",
   "arquetipos": [
    {
     "n": "Boros Aggro",
-    "pct": 10
+    "pct": 9
    },
    {
     "n": "Rakdos Aggro",
-    "pct": 10
+    "pct": 9
    },
    {
     "n": "Affinity",
@@ -50,7 +50,7 @@
    },
    {
     "n": "Blink",
-    "pct": 4
+    "pct": 3
    },
    {
     "n": "4/5c Aggro",
@@ -62,7 +62,7 @@
    },
    {
     "n": "Red Deck Wins",
-    "pct": 0.6
+    "pct": 0.8
    },
    {
     "n": "Mono Black Aggro",
@@ -73,11 +73,11 @@
     "pct": 0.5
    },
    {
-    "n": "Death's Shadow",
-    "pct": 0.3
+    "n": "Selesnya Aggro",
+    "pct": 0.5
    },
    {
-    "n": "Selesnya Aggro",
+    "n": "Death's Shadow",
     "pct": 0.3
    },
    {
@@ -105,6 +105,10 @@
     "pct": 0.2
    },
    {
+    "n": "The Underworld Cookbook",
+    "pct": 0.2
+   },
+   {
     "n": "Other - Aggro",
     "pct": 0.5
    },
@@ -114,7 +118,7 @@
    },
    {
     "n": "UrzaTron",
-    "pct": 5
+    "pct": 6
    },
    {
     "n": "Dimir Control",
@@ -134,7 +138,7 @@
    },
    {
     "n": "Boros Ponza",
-    "pct": 0.5
+    "pct": 0.6
    },
    {
     "n": "Grixis Control",
@@ -170,7 +174,7 @@
    },
    {
     "n": "Creatures Toolbox",
-    "pct": 4
+    "pct": 3
    },
    {
     "n": "Instant Reanimator",
@@ -209,6 +213,10 @@
     "pct": 0.5
    },
    {
+    "n": "Hammer Time",
+    "pct": 0.3
+   },
+   {
     "n": "Valakut",
     "pct": 0.3
    },
@@ -221,16 +229,16 @@
     "pct": 0.2
    },
    {
-    "n": "Hammer Time",
-    "pct": 0.2
-   },
-   {
     "n": "Shifting Woodland",
     "pct": 0.2
    },
    {
+    "n": "Song of Creation",
+    "pct": 0.2
+   },
+   {
     "n": "Other - Combo",
-    "pct": 0.9
+    "pct": 1
    }
   ]
  },
@@ -691,16 +699,16 @@
   {
    "nivel": "nuevo",
    "mazo": "Rakdos Aggro",
-   "titular": "Rakdos Aggro: 10% del metajuego global y nunca te lo has cruzado",
+   "titular": "Rakdos Aggro: 9% del metajuego global y nunca te lo has cruzado",
    "porQue": "Existe fuera con peso real. Si aparece en la liga, hoy irías a ciegas.",
    "datos": {
     "frecLiga": 0,
     "deltaLiga": null,
     "campo": {
      "global": "Rakdos Aggro",
-     "pct": 10,
-     "pctPrev": 9,
-     "delta": 1
+     "pct": 9,
+     "pctPrev": 10,
+     "delta": -1
     },
     "w": 0,
     "l": 0,
@@ -711,35 +719,15 @@
   {
    "nivel": "nuevo",
    "mazo": "UrzaTron",
-   "titular": "UrzaTron: 5% del metajuego global y nunca te lo has cruzado",
+   "titular": "UrzaTron: 6% del metajuego global y nunca te lo has cruzado",
    "porQue": "Existe fuera con peso real. Si aparece en la liga, hoy irías a ciegas.",
    "datos": {
     "frecLiga": 0,
     "deltaLiga": null,
     "campo": {
      "global": "UrzaTron",
-     "pct": 5,
+     "pct": 6,
      "pctPrev": 5,
-     "delta": 0
-    },
-    "w": 0,
-    "l": 0,
-    "wr": null,
-    "n": 0
-   }
-  },
-  {
-   "nivel": "nuevo",
-   "mazo": "Creatures Toolbox",
-   "titular": "Creatures Toolbox: 4% del metajuego global y nunca te lo has cruzado",
-   "porQue": "Existe fuera con peso real. Si aparece en la liga, hoy irías a ciegas.",
-   "datos": {
-    "frecLiga": 0,
-    "deltaLiga": null,
-    "campo": {
-     "global": "Creatures Toolbox",
-     "pct": 4,
-     "pctPrev": 3,
      "delta": 1
     },
     "w": 0,
@@ -761,6 +749,26 @@
      "pct": 3,
      "pctPrev": 3,
      "delta": 0
+    },
+    "w": 0,
+    "l": 0,
+    "wr": null,
+    "n": 0
+   }
+  },
+  {
+   "nivel": "nuevo",
+   "mazo": "Creatures Toolbox",
+   "titular": "Creatures Toolbox: 3% del metajuego global y nunca te lo has cruzado",
+   "porQue": "Existe fuera con peso real. Si aparece en la liga, hoy irías a ciegas.",
+   "datos": {
+    "frecLiga": 0,
+    "deltaLiga": null,
+    "campo": {
+     "global": "Creatures Toolbox",
+     "pct": 3,
+     "pctPrev": 4,
+     "delta": -1
     },
     "w": 0,
     "l": 0,
