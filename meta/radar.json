@@ -643,8 +643,8 @@
     "campo": {
      "global": "UR Aggro",
      "pct": 5,
-     "pctPrev": 4,
-     "delta": 1
+     "pctPrev": 5,
+     "delta": 0
     },
     "w": 2,
     "l": 3,
@@ -743,8 +743,8 @@
     "campo": {
      "global": "4/5c Aggro",
      "pct": 3,
-     "pctPrev": 2,
-     "delta": 1
+     "pctPrev": 3,
+     "delta": 0
     },
     "w": 0,
     "l": 0,
