@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10",
+ "generado": "2026-12-11",
  "comoFunciona": "Cruza el metajuego global de Modern (mtgtop8), la frecuencia con la que Fer se cruza cada mazo en SUS partidas (registro.csv, solo suyas desde el 15-sep-2026) y su récord con la lista que juega (solo las partidas con la Stock, como el resto del dashboard desde el 16-sep-2026). Si algo sube y el récord es malo, salta la alarma. Lo que NO hace: decidir qué carta responde a qué mazo — eso sale del brainstorm con /mtg-expert. El radar dice cuándo hace falta uno y por qué.",
  "umbrales": {
   "winrateMalo": 45,
@@ -21,24 +21,24 @@
   "cadenciaDias": 4,
   "ultimo": "2026-09-06",
   "proximo": "2026-09-10",
-  "diasDesde": 95,
+  "diasDesde": 96,
   "toca": true
  },
  "hayComparacionCampo": true,
  "campoFresco": true,
- "campoDesde": "2026-12-10",
+ "campoDesde": "2026-12-11",
  "campoError": null,
  "campo": {
-  "mazos": 652,
+  "mazos": 672,
   "fuente": "https://mtgtop8.com/format?f=MO&meta=54",
   "arquetipos": [
    {
     "n": "Boros Aggro",
-    "pct": 11
+    "pct": 10
    },
    {
     "n": "Affinity",
-    "pct": 8
+    "pct": 9
    },
    {
     "n": "Rakdos Aggro",
@@ -61,23 +61,23 @@
     "pct": 1
    },
    {
-    "n": "Simic Birthing Ritual",
-    "pct": 0.8
+    "n": "Red Deck Wins",
+    "pct": 0.9
    },
    {
-    "n": "Red Deck Wins",
-    "pct": 0.8
+    "n": "Simic Birthing Ritual",
+    "pct": 0.7
    },
    {
     "n": "Jeskai Aggro",
     "pct": 0.6
    },
    {
-    "n": "Selesnya Aggro",
-    "pct": 0.3
+    "n": "Mono Black Aggro",
+    "pct": 0.6
    },
    {
-    "n": "Mono Black Aggro",
+    "n": "Selesnya Aggro",
     "pct": 0.3
    },
    {
@@ -86,23 +86,23 @@
    },
    {
     "n": "The Underworld Cookbook",
-    "pct": 0.2
+    "pct": 0.1
    },
    {
     "n": "Jund",
-    "pct": 0.2
+    "pct": 0.1
    },
    {
     "n": "Death's Shadow",
-    "pct": 0.2
+    "pct": 0.1
    },
    {
     "n": "Hardened Scales",
-    "pct": 0.2
+    "pct": 0.1
    },
    {
     "n": "Merfolk",
-    "pct": 0.2
+    "pct": 0.1
    },
    {
     "n": "Other - Aggro",
@@ -118,43 +118,43 @@
    },
    {
     "n": "Dimir Control",
-    "pct": 6
+    "pct": 5
    },
    {
     "n": "Esper Control",
-    "pct": 2
+    "pct": 3
    },
    {
     "n": "Boros Ponza",
-    "pct": 2
+    "pct": 1
    },
    {
     "n": "Eldrazi Ramp",
-    "pct": 0.9
+    "pct": 1
    },
    {
     "n": "Mono Black Control",
-    "pct": 0.5
+    "pct": 0.6
    },
    {
     "n": "4/5c Control",
-    "pct": 0.2
+    "pct": 0.1
    },
    {
     "n": "Lantern Control",
-    "pct": 0.2
+    "pct": 0.1
    },
    {
     "n": "UR Control",
-    "pct": 0.2
+    "pct": 0.1
    },
    {
     "n": "Urza",
-    "pct": 0.2
+    "pct": 0.1
    },
    {
     "n": "Other - Control",
-    "pct": 0.5
+    "pct": 0.6
    },
    {
     "n": "Ruby Storm",
@@ -162,7 +162,7 @@
    },
    {
     "n": "Amulet Titan",
-    "pct": 5
+    "pct": 4
    },
    {
     "n": "Living End",
@@ -185,52 +185,52 @@
     "pct": 2
    },
    {
-    "n": "Allosaurus Combo",
-    "pct": 2
-   },
-   {
     "n": "Valakut",
     "pct": 1
    },
    {
+    "n": "Allosaurus Combo",
+    "pct": 1
+   },
+   {
     "n": "Landless",
-    "pct": 0.8
+    "pct": 0.7
    },
    {
     "n": "Dredge",
     "pct": 0.3
    },
    {
+    "n": "Cosmogoyf",
+    "pct": 0.3
+   },
+   {
     "n": "Hammer Time",
-    "pct": 0.2
+    "pct": 0.1
    },
    {
     "n": "CopyCat",
-    "pct": 0.2
+    "pct": 0.1
    },
    {
     "n": "Shifting Woodland",
-    "pct": 0.2
+    "pct": 0.1
    },
    {
     "n": "Infect",
-    "pct": 0.2
+    "pct": 0.1
    },
    {
     "n": "UB Mill",
-    "pct": 0.2
+    "pct": 0.1
    },
    {
     "n": "Creativity",
-    "pct": 0.2
-   },
-   {
-    "n": "Cosmogoyf",
-    "pct": 0.2
+    "pct": 0.1
    },
    {
     "n": "Other - Combo",
-    "pct": 0.6
+    "pct": 0.7
    }
   ]
  },
@@ -598,9 +598,9 @@
     "deltaLiga": 19.5,
     "campo": {
      "global": "Eldrazi Ramp",
-     "pct": 0.9,
-     "pctPrev": 1,
-     "delta": -0.1
+     "pct": 1,
+     "pctPrev": 0.9,
+     "delta": 0.1
     },
     "w": 3,
     "l": 5,
@@ -630,26 +630,6 @@
   },
   {
    "nivel": "adaptarse",
-   "mazo": "Dimir Frog",
-   "titular": "Dimir Frog: es el 7.3% de tu liga y vas 1-3 (25%)",
-   "porQue": "No es que esté subiendo — es que ya pesa en tu liga y lo pierdes. Merece un plan aunque el metajuego no se mueva.",
-   "datos": {
-    "frecLiga": 7.3,
-    "deltaLiga": 0,
-    "campo": {
-     "global": "Dimir Control",
-     "pct": 6,
-     "pctPrev": 5,
-     "delta": 1
-    },
-    "w": 1,
-    "l": 3,
-    "wr": 25,
-    "n": 4
-   }
-  },
-  {
-   "nivel": "adaptarse",
    "mazo": "Izzet Prowess",
    "titular": "Izzet Prowess: es el 7.3% de tu liga y vas 2-3 (40%)",
    "porQue": "No es que esté subiendo — es que ya pesa en tu liga y lo pierdes. Merece un plan aunque el metajuego no se mueva.",
@@ -670,6 +650,26 @@
   },
   {
    "nivel": "adaptarse",
+   "mazo": "Dimir Frog",
+   "titular": "Dimir Frog: es el 7.3% de tu liga y vas 1-3 (25%)",
+   "porQue": "No es que esté subiendo — es que ya pesa en tu liga y lo pierdes. Merece un plan aunque el metajuego no se mueva.",
+   "datos": {
+    "frecLiga": 7.3,
+    "deltaLiga": 0,
+    "campo": {
+     "global": "Dimir Control",
+     "pct": 5,
+     "pctPrev": 6,
+     "delta": -1
+    },
+    "w": 1,
+    "l": 3,
+    "wr": 25,
+    "n": 4
+   }
+  },
+  {
+   "nivel": "adaptarse",
    "mazo": "Broodscale",
    "titular": "Broodscale: es el 7.3% de tu liga y vas 2-4 (33%)",
    "porQue": "No es que esté subiendo — es que ya pesa en tu liga y lo pierdes. Merece un plan aunque el metajuego no se mueva.",
@@ -679,8 +679,8 @@
     "campo": {
      "global": "Broodscale Bloodchief",
      "pct": 3,
-     "pctPrev": 4,
-     "delta": -1
+     "pctPrev": 3,
+     "delta": 0
     },
     "w": 2,
     "l": 4,
@@ -741,6 +741,26 @@
      "pct": 3,
      "pctPrev": 3,
      "delta": 0
+    },
+    "w": 0,
+    "l": 0,
+    "wr": null,
+    "n": 0
+   }
+  },
+  {
+   "nivel": "nuevo",
+   "mazo": "Esper Control",
+   "titular": "Esper Control: 3% del metajuego global y nunca te lo has cruzado",
+   "porQue": "Existe fuera con peso real. Si aparece en la liga, hoy irías a ciegas.",
+   "datos": {
+    "frecLiga": 0,
+    "deltaLiga": null,
+    "campo": {
+     "global": "Esper Control",
+     "pct": 3,
+     "pctPrev": 2,
+     "delta": 1
     },
     "w": 0,
     "l": 0,
