@@ -1,9 +1,9 @@
 {
-  "generado": "2026-12-09",
+  "generado": "2026-12-12",
   "fuente": "https://mtgtop8.com/archetype?a=351&meta=54&f=MO",
   "mazos": 60,
   "ventanaDias": 28,
-  "consenso": 65,
+  "consenso": 69,
   "listaMedia": {
     "main": [
       {
@@ -15,11 +15,11 @@
         "q": 4
       },
       {
-        "n": "Preordain",
+        "n": "Lightning Bolt",
         "q": 4
       },
       {
-        "n": "Lightning Bolt",
+        "n": "Preordain",
         "q": 4
       },
       {
@@ -43,12 +43,12 @@
         "q": 4
       },
       {
-        "n": "Fiery Islet",
-        "q": 2
-      },
-      {
         "n": "Lava Dart",
         "q": 4
+      },
+      {
+        "n": "Fiery Islet",
+        "q": 2
       },
       {
         "n": "Mountain",
@@ -64,7 +64,7 @@
       },
       {
         "n": "Mutagenic Growth",
-        "q": 2
+        "q": 4
       },
       {
         "n": "Bloodstained Mire",
@@ -111,27 +111,29 @@
       {
         "n": "Spell Snare",
         "q": 2
-      },
+      }
+    ],
+    "totalMain": 65,
+    "totalSide": 12,
+    "sideDisputa": [
       {
         "n": "Obsidian Charmaw",
+        "pct": 38,
         "q": 2
       },
       {
         "n": "Mystical Dispute",
+        "pct": 38,
         "q": 1
-      }
-    ],
-    "totalMain": 63,
-    "totalSide": 15,
-    "sideDisputa": [
+      },
       {
         "n": "Surgical Extraction",
-        "pct": 33,
+        "pct": 32,
         "q": 1
       },
       {
         "n": "Into the Flood Maw",
-        "pct": 22,
+        "pct": 25,
         "q": 1
       },
       {
@@ -171,6 +173,15 @@
       "max": 4
     },
     {
+      "n": "Lightning Bolt",
+      "decks": 60,
+      "pct": 100,
+      "avg": 3.98,
+      "typical": 4,
+      "min": 3,
+      "max": 4
+    },
+    {
       "n": "Preordain",
       "decks": 60,
       "pct": 100,
@@ -180,19 +191,10 @@
       "max": 4
     },
     {
-      "n": "Lightning Bolt",
-      "decks": 60,
-      "pct": 100,
-      "avg": 3.97,
-      "typical": 4,
-      "min": 3,
-      "max": 4
-    },
-    {
       "n": "Steam Vents",
       "decks": 60,
       "pct": 100,
-      "avg": 3.13,
+      "avg": 3.15,
       "typical": 3,
       "min": 3,
       "max": 4
@@ -201,7 +203,7 @@
       "n": "Expressive Iteration",
       "decks": 59,
       "pct": 98,
-      "avg": 3.39,
+      "avg": 3.42,
       "typical": 4,
       "min": 2,
       "max": 4
@@ -210,15 +212,15 @@
       "n": "Scalding Tarn",
       "decks": 59,
       "pct": 98,
-      "avg": 3.02,
+      "avg": 3.07,
       "typical": 4,
       "min": 1,
       "max": 4
     },
     {
       "n": "Thundering Falls",
-      "decks": 58,
-      "pct": 97,
+      "decks": 59,
+      "pct": 98,
       "avg": 1,
       "typical": 1,
       "min": 1,
@@ -226,99 +228,99 @@
     },
     {
       "n": "Cori-Steel Cutter",
-      "decks": 56,
-      "pct": 93,
+      "decks": 58,
+      "pct": 97,
       "avg": 4,
       "typical": 4,
       "min": 4,
       "max": 4
     },
     {
-      "n": "Fiery Islet",
-      "decks": 56,
-      "pct": 93,
-      "avg": 1.61,
-      "typical": 2,
-      "min": 1,
-      "max": 2
-    },
-    {
       "n": "Lava Dart",
-      "decks": 55,
-      "pct": 92,
+      "decks": 57,
+      "pct": 95,
       "avg": 3.98,
       "typical": 4,
       "min": 3,
       "max": 4
     },
     {
+      "n": "Fiery Islet",
+      "decks": 57,
+      "pct": 95,
+      "avg": 1.61,
+      "typical": 2,
+      "min": 1,
+      "max": 2
+    },
+    {
       "n": "Mountain",
-      "decks": 55,
-      "pct": 92,
-      "avg": 2.64,
+      "decks": 56,
+      "pct": 93,
+      "avg": 2.68,
       "typical": 3,
       "min": 1,
       "max": 4
     },
     {
       "n": "Monastery Swiftspear",
-      "decks": 53,
-      "pct": 88,
-      "avg": 3.92,
+      "decks": 55,
+      "pct": 92,
+      "avg": 3.93,
       "typical": 4,
       "min": 2,
       "max": 4
     },
     {
       "n": "Slickshot Show-Off",
-      "decks": 51,
-      "pct": 85,
-      "avg": 3.63,
+      "decks": 53,
+      "pct": 88,
+      "avg": 3.6,
       "typical": 4,
       "min": 1,
       "max": 4
     },
     {
       "n": "Mutagenic Growth",
-      "decks": 51,
-      "pct": 85,
-      "avg": 2.98,
-      "typical": 2,
+      "decks": 53,
+      "pct": 88,
+      "avg": 3.06,
+      "typical": 4,
       "min": 2,
       "max": 4
     },
     {
       "n": "Bloodstained Mire",
-      "decks": 51,
-      "pct": 85,
-      "avg": 2.61,
+      "decks": 53,
+      "pct": 88,
+      "avg": 2.51,
       "typical": 3,
       "min": 1,
       "max": 4
     },
     {
       "n": "Violent Urge",
-      "decks": 43,
-      "pct": 72,
-      "avg": 1.77,
+      "decks": 45,
+      "pct": 75,
+      "avg": 1.73,
       "typical": 2,
       "min": 1,
       "max": 4
     },
     {
       "n": "Wooded Foothills",
-      "decks": 42,
-      "pct": 70,
-      "avg": 2.69,
+      "decks": 43,
+      "pct": 72,
+      "avg": 2.67,
       "typical": 3,
       "min": 1,
       "max": 4
     },
     {
       "n": "Arid Mesa",
-      "decks": 38,
-      "pct": 63,
-      "avg": 2.61,
+      "decks": 40,
+      "pct": 67,
+      "avg": 2.67,
       "typical": 3,
       "min": 1,
       "max": 4
@@ -327,34 +329,34 @@
       "n": "Unholy Heat",
       "decks": 33,
       "pct": 55,
-      "avg": 1.52,
+      "avg": 1.33,
       "typical": 1,
       "min": 1,
       "max": 4
     },
     {
       "n": "Tormod's Crypt",
-      "decks": 27,
-      "pct": 45,
-      "avg": 1.07,
+      "decks": 26,
+      "pct": 43,
+      "avg": 1.08,
       "typical": 1,
       "min": 1,
       "max": 2
     },
     {
       "n": "Boomerang Basics",
-      "decks": 19,
-      "pct": 32,
-      "avg": 2.63,
+      "decks": 18,
+      "pct": 30,
+      "avg": 2.61,
       "typical": 3,
       "min": 1,
       "max": 4
     },
     {
       "n": "Pompous Battlemage",
-      "decks": 16,
-      "pct": 27,
-      "avg": 1.94,
+      "decks": 18,
+      "pct": 30,
+      "avg": 1.83,
       "typical": 2,
       "min": 1,
       "max": 4
@@ -379,26 +381,26 @@
     },
     {
       "n": "Island",
-      "decks": 7,
-      "pct": 12,
-      "avg": 2.14,
+      "decks": 5,
+      "pct": 8,
+      "avg": 2,
       "typical": 3,
       "min": 1,
       "max": 3
     },
     {
       "n": "Polluted Delta",
-      "decks": 6,
-      "pct": 10,
-      "avg": 2.33,
-      "typical": 2,
+      "decks": 4,
+      "pct": 7,
+      "avg": 2.5,
+      "typical": 4,
       "min": 1,
       "max": 4
     },
     {
       "n": "Ragavan, Nimble Pilferer",
-      "decks": 5,
-      "pct": 8,
+      "decks": 3,
+      "pct": 5,
       "avg": 4,
       "typical": 4,
       "min": 4,
@@ -406,78 +408,42 @@
     },
     {
       "n": "Counterspell",
-      "decks": 5,
-      "pct": 8,
-      "avg": 3.6,
+      "decks": 3,
+      "pct": 5,
+      "avg": 3.33,
       "typical": 4,
       "min": 2,
       "max": 4
     },
     {
       "n": "Spirebluff Canal",
-      "decks": 5,
-      "pct": 8,
-      "avg": 3.4,
+      "decks": 3,
+      "pct": 5,
+      "avg": 3.33,
       "typical": 4,
       "min": 2,
       "max": 4
     },
     {
       "n": "Murktide Regent",
-      "decks": 5,
-      "pct": 8,
-      "avg": 2.8,
+      "decks": 3,
+      "pct": 5,
+      "avg": 3,
       "typical": 3,
+      "min": 3,
+      "max": 3
+    },
+    {
+      "n": "Spell Snare",
+      "decks": 3,
+      "pct": 5,
+      "avg": 2.33,
+      "typical": 2,
       "min": 2,
       "max": 3
     },
     {
       "n": "Force of Negation",
-      "decks": 5,
-      "pct": 8,
-      "avg": 1.4,
-      "typical": 1,
-      "min": 1,
-      "max": 2
-    },
-    {
-      "n": "Spell Snare",
-      "decks": 4,
-      "pct": 7,
-      "avg": 2.5,
-      "typical": 3,
-      "min": 2,
-      "max": 3
-    },
-    {
-      "n": "Flooded Strand",
-      "decks": 4,
-      "pct": 7,
-      "avg": 2,
-      "typical": 1,
-      "min": 1,
-      "max": 4
-    },
-    {
-      "n": "Subtlety",
-      "decks": 4,
-      "pct": 7,
-      "avg": 1.5,
-      "typical": 2,
-      "min": 1,
-      "max": 2
-    },
-    {
-      "n": "Spell Pierce",
-      "decks": 4,
-      "pct": 7,
-      "avg": 1.25,
-      "typical": 1,
-      "min": 1,
-      "max": 2
-    },
-    {
-      "n": "Misty Rainforest",
       "decks": 3,
       "pct": 5,
       "avg": 1.67,
@@ -493,6 +459,42 @@
       "typical": 4,
       "min": 2,
       "max": 4
+    },
+    {
+      "n": "Flooded Strand",
+      "decks": 2,
+      "pct": 3,
+      "avg": 2.5,
+      "typical": 4,
+      "min": 1,
+      "max": 4
+    },
+    {
+      "n": "Misty Rainforest",
+      "decks": 2,
+      "pct": 3,
+      "avg": 1.5,
+      "typical": 2,
+      "min": 1,
+      "max": 2
+    },
+    {
+      "n": "Subtlety",
+      "decks": 2,
+      "pct": 3,
+      "avg": 1.5,
+      "typical": 2,
+      "min": 1,
+      "max": 2
+    },
+    {
+      "n": "Spell Pierce",
+      "decks": 2,
+      "pct": 3,
+      "avg": 1,
+      "typical": 1,
+      "min": 1,
+      "max": 1
     },
     {
       "n": "Academic Dispute",
@@ -511,15 +513,6 @@
       "typical": 3,
       "min": 3,
       "max": 3
-    },
-    {
-      "n": "Brazen Borrower",
-      "decks": 1,
-      "pct": 2,
-      "avg": 2,
-      "typical": 2,
-      "min": 2,
-      "max": 2
     },
     {
       "n": "Engineered Explosives",
@@ -558,24 +551,6 @@
       "max": 2
     },
     {
-      "n": "Bilbo, Thief in the Night",
-      "decks": 1,
-      "pct": 2,
-      "avg": 1,
-      "typical": 1,
-      "min": 1,
-      "max": 1
-    },
-    {
-      "n": "Blood Moon",
-      "decks": 1,
-      "pct": 2,
-      "avg": 1,
-      "typical": 1,
-      "min": 1,
-      "max": 1
-    },
-    {
       "n": "Consign to Memory",
       "decks": 1,
       "pct": 2,
@@ -612,15 +587,6 @@
       "max": 1
     },
     {
-      "n": "Jace, the Mind Sculptor",
-      "decks": 1,
-      "pct": 2,
-      "avg": 1,
-      "typical": 1,
-      "min": 1,
-      "max": 1
-    },
-    {
       "n": "Otawara, Soaring City",
       "decks": 1,
       "pct": 2,
@@ -646,15 +612,6 @@
       "typical": 1,
       "min": 1,
       "max": 1
-    },
-    {
-      "n": "Theorist's Sanctum",
-      "decks": 1,
-      "pct": 2,
-      "avg": 1,
-      "typical": 1,
-      "min": 1,
-      "max": 1
     }
   ],
   "side": [
@@ -662,51 +619,51 @@
       "n": "Consign to Memory",
       "decks": 60,
       "pct": 100,
-      "avg": 3.43,
+      "avg": 3.37,
       "typical": 3,
-      "min": 3,
+      "min": 2,
       "max": 4
     },
     {
       "n": "Unholy Heat",
-      "decks": 56,
-      "pct": 93,
-      "avg": 3.04,
+      "decks": 58,
+      "pct": 97,
+      "avg": 3.03,
       "typical": 3,
       "min": 1,
       "max": 4
     },
     {
       "n": "Spell Pierce",
-      "decks": 51,
-      "pct": 85,
-      "avg": 1.71,
+      "decks": 53,
+      "pct": 88,
+      "avg": 1.75,
       "typical": 2,
       "min": 1,
-      "max": 2
+      "max": 3
     },
     {
       "n": "Meltdown",
-      "decks": 50,
-      "pct": 83,
-      "avg": 1.28,
+      "decks": 51,
+      "pct": 85,
+      "avg": 1.27,
       "typical": 1,
       "min": 1,
       "max": 2
     },
     {
       "n": "Tormod's Crypt",
-      "decks": 40,
-      "pct": 67,
-      "avg": 1.55,
+      "decks": 42,
+      "pct": 70,
+      "avg": 1.6,
       "typical": 1,
       "min": 1,
       "max": 3
     },
     {
       "n": "Spell Snare",
-      "decks": 32,
-      "pct": 53,
+      "decks": 33,
+      "pct": 55,
       "avg": 1.97,
       "typical": 2,
       "min": 1,
@@ -714,36 +671,36 @@
     },
     {
       "n": "Obsidian Charmaw",
-      "decks": 26,
-      "pct": 43,
-      "avg": 2.08,
+      "decks": 23,
+      "pct": 38,
+      "avg": 2.04,
       "typical": 2,
       "min": 1,
       "max": 4
     },
     {
       "n": "Mystical Dispute",
-      "decks": 25,
-      "pct": 42,
-      "avg": 1.2,
+      "decks": 23,
+      "pct": 38,
+      "avg": 1.13,
       "typical": 1,
       "min": 1,
       "max": 3
     },
     {
       "n": "Surgical Extraction",
-      "decks": 20,
-      "pct": 33,
-      "avg": 1.25,
+      "decks": 19,
+      "pct": 32,
+      "avg": 1.26,
       "typical": 1,
       "min": 1,
       "max": 2
     },
     {
       "n": "Into the Flood Maw",
-      "decks": 13,
-      "pct": 22,
-      "avg": 1.54,
+      "decks": 15,
+      "pct": 25,
+      "avg": 1.47,
       "typical": 1,
       "min": 1,
       "max": 3
@@ -779,28 +736,19 @@
       "n": "Blood Moon",
       "decks": 6,
       "pct": 10,
-      "avg": 1.33,
-      "typical": 1,
+      "avg": 1.5,
+      "typical": 2,
       "min": 1,
       "max": 2
     },
     {
       "n": "Soul-Guide Lantern",
-      "decks": 6,
-      "pct": 10,
-      "avg": 1.33,
+      "decks": 5,
+      "pct": 8,
+      "avg": 1.2,
       "typical": 1,
       "min": 1,
       "max": 2
-    },
-    {
-      "n": "Expressive Iteration",
-      "decks": 5,
-      "pct": 8,
-      "avg": 1,
-      "typical": 1,
-      "min": 1,
-      "max": 1
     },
     {
       "n": "Anthropological Mission",
@@ -812,27 +760,9 @@
       "max": 2
     },
     {
-      "n": "Fire Magic",
-      "decks": 3,
-      "pct": 5,
-      "avg": 1.67,
-      "typical": 2,
-      "min": 1,
-      "max": 2
-    },
-    {
-      "n": "Engineered Explosives",
-      "decks": 3,
-      "pct": 5,
-      "avg": 1.33,
-      "typical": 1,
-      "min": 1,
-      "max": 2
-    },
-    {
-      "n": "Abrade",
-      "decks": 3,
-      "pct": 5,
+      "n": "Expressive Iteration",
+      "decks": 4,
+      "pct": 7,
       "avg": 1,
       "typical": 1,
       "min": 1,
@@ -866,9 +796,27 @@
       "max": 1
     },
     {
-      "n": "Test of Talents",
-      "decks": 3,
-      "pct": 5,
+      "n": "Engineered Explosives",
+      "decks": 2,
+      "pct": 3,
+      "avg": 1.5,
+      "typical": 2,
+      "min": 1,
+      "max": 2
+    },
+    {
+      "n": "Fire Magic",
+      "decks": 2,
+      "pct": 3,
+      "avg": 1.5,
+      "typical": 2,
+      "min": 1,
+      "max": 2
+    },
+    {
+      "n": "Abrade",
+      "decks": 2,
+      "pct": 3,
       "avg": 1,
       "typical": 1,
       "min": 1,
@@ -894,6 +842,24 @@
     },
     {
       "n": "Steel Wrecking Ball",
+      "decks": 2,
+      "pct": 3,
+      "avg": 1,
+      "typical": 1,
+      "min": 1,
+      "max": 1
+    },
+    {
+      "n": "Test of Talents",
+      "decks": 2,
+      "pct": 3,
+      "avg": 1,
+      "typical": 1,
+      "min": 1,
+      "max": 1
+    },
+    {
+      "n": "Violent Urge",
       "decks": 2,
       "pct": 3,
       "avg": 1,
@@ -957,15 +923,6 @@
     },
     {
       "n": "Brotherhood's End",
-      "decks": 1,
-      "pct": 2,
-      "avg": 1,
-      "typical": 1,
-      "min": 1,
-      "max": 1
-    },
-    {
-      "n": "Chandra, Chill of Compliance",
       "decks": 1,
       "pct": 2,
       "avg": 1,
@@ -1058,22 +1015,27 @@
     "campoJuegaYoNo": [
       {
         "n": "Bloodstained Mire",
-        "pct": 85,
+        "pct": 88,
         "zona": "main"
       },
       {
         "n": "Tormod's Crypt",
-        "pct": 67,
+        "pct": 70,
         "zona": "side"
       },
       {
         "n": "Obsidian Charmaw",
-        "pct": 43,
+        "pct": 38,
         "zona": "side"
       },
       {
         "n": "Mystical Dispute",
-        "pct": 42,
+        "pct": 38,
+        "zona": "side"
+      },
+      {
+        "n": "Into the Flood Maw",
+        "pct": 25,
         "zona": "side"
       }
     ],
@@ -1096,14 +1058,6 @@
         "menor": true
       },
       {
-        "n": "Mutagenic Growth",
-        "mio": 4,
-        "campo": 2,
-        "pct": 85,
-        "zona": "main",
-        "menor": false
-      },
-      {
         "n": "Consign to Memory",
         "mio": 4,
         "campo": 3,
@@ -1115,7 +1069,7 @@
         "n": "Meltdown",
         "mio": 2,
         "campo": 1,
-        "pct": 83,
+        "pct": 85,
         "zona": "side",
         "menor": false
       },
@@ -1123,19 +1077,19 @@
         "n": "Surgical Extraction",
         "mio": 2,
         "campo": 1,
-        "pct": 33,
+        "pct": 32,
         "zona": "side",
         "menor": false
       }
     ]
   },
   "sugerencias": [
-    "Las listas de Izzet juegan Bloodstained Mire (85% · main) y tu lista no lo lleva.",
-    "Las listas de Izzet juegan Tormod's Crypt (67% · side) y tu lista no lo lleva.",
-    "Las listas de Izzet juegan Obsidian Charmaw (43% · side) y tu lista no lo lleva.",
-    "Las listas de Izzet juegan Mystical Dispute (42% · side) y tu lista no lo lleva.",
+    "Las listas de Izzet juegan Bloodstained Mire (88% · main) y tu lista no lo lleva.",
+    "Las listas de Izzet juegan Tormod's Crypt (70% · side) y tu lista no lo lleva.",
+    "Las listas de Izzet juegan Obsidian Charmaw (38% · side) y tu lista no lo lleva.",
+    "Las listas de Izzet juegan Mystical Dispute (38% · side) y tu lista no lo lleva.",
+    "Las listas de Izzet juegan Into the Flood Maw (25% · side) y tu lista no lo lleva.",
     "Expressive Iteration (main): tu 3, el consenso 4.",
-    "Mutagenic Growth (main): tu 4, el consenso 2.",
     "Consign to Memory (side): tu 4, el consenso 3.",
     "Meltdown (side): tu 2, el consenso 1.",
     "Surgical Extraction (side): tu 2, el consenso 1."
