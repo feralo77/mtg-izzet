@@ -595,8 +595,8 @@
     "campo": {
      "global": "Eldrazi Ramp",
      "pct": 0.6,
-     "pctPrev": 0.9,
-     "delta": -0.3
+     "pctPrev": 0.6,
+     "delta": 0
     },
     "w": 3,
     "l": 5,
@@ -695,8 +695,8 @@
     "campo": {
      "global": "UrzaTron",
      "pct": 9,
-     "pctPrev": 8,
-     "delta": 1
+     "pctPrev": 9,
+     "delta": 0
     },
     "w": 0,
     "l": 0,
