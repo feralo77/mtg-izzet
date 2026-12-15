@@ -1,5 +1,7 @@
 # MTG · Izzet Prowess — Centro de mando
 
+> **Dónde está montado cada componente** (servicios, nombres, cuentas, claves, cómo publicar): [`INFRAESTRUCTURA.md`](INFRAESTRUCTURA.md).
+
 Dashboard de estadísticas para el mazo **Izzet Prowess** (Modern) de [@feralo77](https://github.com/feralo77) en las **ligas de Magic Online**. Nadie teclea resultados: un **robot diario** lee los logs de MTGO y los apuntes desde Drive y publica los datos aquí.
 
 > ### El enfoque (15-sep-2026)
