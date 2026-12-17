@@ -29,7 +29,7 @@
  "campoDesde": "2026-12-17",
  "campoError": null,
  "campo": {
-  "mazos": 638,
+  "mazos": 671,
   "fuente": "https://mtgtop8.com/format?f=MO&meta=54",
   "arquetipos": [
    {
@@ -62,7 +62,7 @@
    },
    {
     "n": "Red Deck Wins",
-    "pct": 0.9
+    "pct": 1
    },
    {
     "n": "Mono Black Aggro",
@@ -82,19 +82,19 @@
    },
    {
     "n": "Cascade Crash",
-    "pct": 0.2
+    "pct": 0.1
    },
    {
     "n": "Hardened Scales",
-    "pct": 0.2
+    "pct": 0.1
    },
    {
     "n": "Hollow One",
-    "pct": 0.2
+    "pct": 0.1
    },
    {
     "n": "Golgari Aggro",
-    "pct": 0.2
+    "pct": 0.1
    },
    {
     "n": "Other - Aggro",
@@ -122,11 +122,11 @@
    },
    {
     "n": "Eldrazi Ramp",
-    "pct": 0.6
+    "pct": 0.9
    },
    {
     "n": "Mono Black Control",
-    "pct": 0.5
+    "pct": 0.4
    },
    {
     "n": "UR Control",
@@ -134,19 +134,19 @@
    },
    {
     "n": "Urza",
-    "pct": 0.2
+    "pct": 0.1
    },
    {
     "n": "Bant Control",
-    "pct": 0.2
+    "pct": 0.1
    },
    {
     "n": "Grixis Control",
-    "pct": 0.2
+    "pct": 0.1
    },
    {
     "n": "Lantern Control",
-    "pct": 0.2
+    "pct": 0.1
    },
    {
     "n": "Other - Control",
@@ -157,11 +157,11 @@
     "pct": 5
    },
    {
-    "n": "Amulet Titan",
+    "n": "Living End",
     "pct": 4
    },
    {
-    "n": "Living End",
+    "n": "Amulet Titan",
     "pct": 4
    },
    {
@@ -174,7 +174,7 @@
    },
    {
     "n": "Reanimator",
-    "pct": 2
+    "pct": 1
    },
    {
     "n": "Allosaurus Combo",
@@ -198,11 +198,11 @@
    },
    {
     "n": "Cosmogoyf",
-    "pct": 0.5
+    "pct": 0.4
    },
    {
     "n": "Infect",
-    "pct": 0.2
+    "pct": 0.1
    },
    {
     "n": "Other - Combo",
@@ -574,9 +574,9 @@
     "deltaLiga": 19.5,
     "campo": {
      "global": "Eldrazi Ramp",
-     "pct": 0.6,
+     "pct": 0.9,
      "pctPrev": 0.6,
-     "delta": 0
+     "delta": 0.3
     },
     "w": 3,
     "l": 5,
