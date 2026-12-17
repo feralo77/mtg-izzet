@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-16",
+  "generado": "2026-12-17",
   "fuente": "https://mtgtop8.com/archetype?a=351&meta=54&f=MO",
   "mazos": 60,
   "ventanaDias": 28,
@@ -97,12 +97,12 @@
         "q": 3
       },
       {
-        "n": "Spell Pierce",
-        "q": 2
-      },
-      {
         "n": "Meltdown",
         "q": 1
+      },
+      {
+        "n": "Spell Pierce",
+        "q": 2
       },
       {
         "n": "Tormod's Crypt",
@@ -117,13 +117,13 @@
     "totalSide": 13,
     "sideDisputa": [
       {
-        "n": "Mystical Dispute",
-        "pct": 35,
+        "n": "Into the Flood Maw",
+        "pct": 37,
         "q": 1
       },
       {
-        "n": "Into the Flood Maw",
-        "pct": 33,
+        "n": "Mystical Dispute",
+        "pct": 37,
         "q": 1
       },
       {
@@ -138,7 +138,7 @@
       },
       {
         "n": "Surgical Extraction",
-        "pct": 20,
+        "pct": 17,
         "q": 1
       },
       {
@@ -198,7 +198,7 @@
       "n": "Expressive Iteration",
       "decks": 59,
       "pct": 98,
-      "avg": 3.39,
+      "avg": 3.41,
       "typical": 4,
       "min": 2,
       "max": 4
@@ -207,7 +207,7 @@
       "n": "Scalding Tarn",
       "decks": 59,
       "pct": 98,
-      "avg": 3.02,
+      "avg": 2.97,
       "typical": 3,
       "min": 1,
       "max": 4
@@ -261,7 +261,7 @@
       "n": "Fiery Islet",
       "decks": 55,
       "pct": 92,
-      "avg": 1.65,
+      "avg": 1.64,
       "typical": 2,
       "min": 1,
       "max": 2
@@ -270,7 +270,7 @@
       "n": "Bloodstained Mire",
       "decks": 51,
       "pct": 85,
-      "avg": 2.49,
+      "avg": 2.47,
       "typical": 3,
       "min": 1,
       "max": 4
@@ -288,15 +288,15 @@
       "n": "Mutagenic Growth",
       "decks": 50,
       "pct": 83,
-      "avg": 3.22,
+      "avg": 3.26,
       "typical": 4,
       "min": 2,
       "max": 4
     },
     {
       "n": "Arid Mesa",
-      "decks": 45,
-      "pct": 75,
+      "decks": 48,
+      "pct": 80,
       "avg": 2.67,
       "typical": 3,
       "min": 1,
@@ -304,35 +304,35 @@
     },
     {
       "n": "Violent Urge",
-      "decks": 43,
-      "pct": 72,
-      "avg": 1.81,
+      "decks": 44,
+      "pct": 73,
+      "avg": 1.8,
       "typical": 2,
       "min": 1,
       "max": 4
     },
     {
       "n": "Wooded Foothills",
-      "decks": 39,
-      "pct": 65,
-      "avg": 2.59,
+      "decks": 38,
+      "pct": 63,
+      "avg": 2.58,
       "typical": 3,
       "min": 1,
       "max": 4
     },
     {
       "n": "Unholy Heat",
-      "decks": 32,
-      "pct": 53,
-      "avg": 1.44,
+      "decks": 33,
+      "pct": 55,
+      "avg": 1.42,
       "typical": 1,
       "min": 1,
       "max": 4
     },
     {
       "n": "Tormod's Crypt",
-      "decks": 22,
-      "pct": 37,
+      "decks": 21,
+      "pct": 35,
       "avg": 1.14,
       "typical": 1,
       "min": 1,
@@ -342,16 +342,16 @@
       "n": "Pompous Battlemage",
       "decks": 18,
       "pct": 30,
-      "avg": 1.83,
+      "avg": 1.72,
       "typical": 2,
       "min": 1,
       "max": 4
     },
     {
       "n": "Boomerang Basics",
-      "decks": 17,
-      "pct": 28,
-      "avg": 2.71,
+      "decks": 16,
+      "pct": 27,
+      "avg": 2.75,
       "typical": 3,
       "min": 1,
       "max": 4
@@ -375,15 +375,6 @@
       "max": 3
     },
     {
-      "n": "Stomping Ground",
-      "decks": 7,
-      "pct": 12,
-      "avg": 1,
-      "typical": 1,
-      "min": 1,
-      "max": 1
-    },
-    {
       "n": "Polluted Delta",
       "decks": 6,
       "pct": 10,
@@ -391,6 +382,15 @@
       "typical": 2,
       "min": 1,
       "max": 4
+    },
+    {
+      "n": "Stomping Ground",
+      "decks": 6,
+      "pct": 10,
+      "avg": 1,
+      "typical": 1,
+      "min": 1,
+      "max": 1
     },
     {
       "n": "Ragavan, Nimble Pilferer",
@@ -490,6 +490,15 @@
       "typical": 2,
       "min": 1,
       "max": 2
+    },
+    {
+      "n": "Sacred Foundry",
+      "decks": 2,
+      "pct": 3,
+      "avg": 1,
+      "typical": 1,
+      "min": 1,
+      "max": 1
     },
     {
       "n": "Spell Pierce",
@@ -598,15 +607,6 @@
       "typical": 1,
       "min": 1,
       "max": 1
-    },
-    {
-      "n": "Sacred Foundry",
-      "decks": 1,
-      "pct": 2,
-      "avg": 1,
-      "typical": 1,
-      "min": 1,
-      "max": 1
     }
   ],
   "side": [
@@ -614,7 +614,7 @@
       "n": "Consign to Memory",
       "decks": 59,
       "pct": 98,
-      "avg": 3.36,
+      "avg": 3.29,
       "typical": 3,
       "min": 2,
       "max": 4
@@ -623,10 +623,19 @@
       "n": "Unholy Heat",
       "decks": 56,
       "pct": 93,
-      "avg": 3.07,
+      "avg": 3.04,
       "typical": 3,
       "min": 1,
       "max": 4
+    },
+    {
+      "n": "Meltdown",
+      "decks": 53,
+      "pct": 88,
+      "avg": 1.38,
+      "typical": 1,
+      "min": 1,
+      "max": 2
     },
     {
       "n": "Spell Pierce",
@@ -638,19 +647,10 @@
       "max": 3
     },
     {
-      "n": "Meltdown",
-      "decks": 52,
-      "pct": 87,
-      "avg": 1.38,
-      "typical": 1,
-      "min": 1,
-      "max": 2
-    },
-    {
       "n": "Tormod's Crypt",
-      "decks": 46,
-      "pct": 77,
-      "avg": 1.67,
+      "decks": 48,
+      "pct": 80,
+      "avg": 1.69,
       "typical": 2,
       "min": 1,
       "max": 3
@@ -665,19 +665,19 @@
       "max": 3
     },
     {
-      "n": "Mystical Dispute",
-      "decks": 21,
-      "pct": 35,
-      "avg": 1.19,
+      "n": "Into the Flood Maw",
+      "decks": 22,
+      "pct": 37,
+      "avg": 1.41,
       "typical": 1,
       "min": 1,
       "max": 3
     },
     {
-      "n": "Into the Flood Maw",
-      "decks": 20,
-      "pct": 33,
-      "avg": 1.45,
+      "n": "Mystical Dispute",
+      "decks": 22,
+      "pct": 37,
+      "avg": 1.18,
       "typical": 1,
       "min": 1,
       "max": 3
@@ -702,9 +702,9 @@
     },
     {
       "n": "Surgical Extraction",
-      "decks": 12,
-      "pct": 20,
-      "avg": 1.33,
+      "decks": 10,
+      "pct": 17,
+      "avg": 1.3,
       "typical": 1,
       "min": 1,
       "max": 2
@@ -720,15 +720,15 @@
     },
     {
       "n": "Pick Your Poison",
-      "decks": 6,
-      "pct": 10,
-      "avg": 1.33,
+      "decks": 5,
+      "pct": 8,
+      "avg": 1.4,
       "typical": 1,
       "min": 1,
       "max": 3
     },
     {
-      "n": "Heritage Reclamation",
+      "n": "End the Festivities",
       "decks": 5,
       "pct": 8,
       "avg": 1,
@@ -746,7 +746,7 @@
       "max": 2
     },
     {
-      "n": "End the Festivities",
+      "n": "Expressive Iteration",
       "decks": 4,
       "pct": 7,
       "avg": 1,
@@ -755,7 +755,7 @@
       "max": 1
     },
     {
-      "n": "Expressive Iteration",
+      "n": "Heritage Reclamation",
       "decks": 4,
       "pct": 7,
       "avg": 1,
@@ -782,25 +782,16 @@
       "max": 1
     },
     {
-      "n": "Brazen Borrower",
-      "decks": 3,
-      "pct": 5,
-      "avg": 1,
-      "typical": 1,
-      "min": 1,
-      "max": 1
-    },
-    {
-      "n": "Prismari Charm",
-      "decks": 3,
-      "pct": 5,
-      "avg": 1,
-      "typical": 1,
-      "min": 1,
-      "max": 1
-    },
-    {
       "n": "Stern Scolding",
+      "decks": 3,
+      "pct": 5,
+      "avg": 1,
+      "typical": 1,
+      "min": 1,
+      "max": 1
+    },
+    {
+      "n": "Violent Urge",
       "decks": 3,
       "pct": 5,
       "avg": 1,
@@ -818,6 +809,15 @@
       "max": 4
     },
     {
+      "n": "Wear/Tear",
+      "decks": 2,
+      "pct": 3,
+      "avg": 2,
+      "typical": 3,
+      "min": 1,
+      "max": 3
+    },
+    {
       "n": "Fire Magic",
       "decks": 2,
       "pct": 3,
@@ -828,6 +828,24 @@
     },
     {
       "n": "Boomerang Basics",
+      "decks": 2,
+      "pct": 3,
+      "avg": 1,
+      "typical": 1,
+      "min": 1,
+      "max": 1
+    },
+    {
+      "n": "Brazen Borrower",
+      "decks": 2,
+      "pct": 3,
+      "avg": 1,
+      "typical": 1,
+      "min": 1,
+      "max": 1
+    },
+    {
+      "n": "Prismari Charm",
       "decks": 2,
       "pct": 3,
       "avg": 1,
@@ -854,25 +872,7 @@
       "max": 1
     },
     {
-      "n": "Violent Urge",
-      "decks": 2,
-      "pct": 3,
-      "avg": 1,
-      "typical": 1,
-      "min": 1,
-      "max": 1
-    },
-    {
       "n": "Magus of the Moon",
-      "decks": 1,
-      "pct": 2,
-      "avg": 3,
-      "typical": 3,
-      "min": 3,
-      "max": 3
-    },
-    {
-      "n": "Wear/Tear",
       "decks": 1,
       "pct": 2,
       "avg": 3,
@@ -900,6 +900,15 @@
     },
     {
       "n": "Monstrous Rage",
+      "decks": 1,
+      "pct": 2,
+      "avg": 2,
+      "typical": 2,
+      "min": 2,
+      "max": 2
+    },
+    {
+      "n": "Prismatic Ending",
       "decks": 1,
       "pct": 2,
       "avg": 2,
@@ -1078,17 +1087,17 @@
       },
       {
         "n": "Tormod's Crypt",
-        "pct": 77,
-        "zona": "side"
-      },
-      {
-        "n": "Mystical Dispute",
-        "pct": 35,
+        "pct": 80,
         "zona": "side"
       },
       {
         "n": "Into the Flood Maw",
-        "pct": 33,
+        "pct": 37,
+        "zona": "side"
+      },
+      {
+        "n": "Mystical Dispute",
+        "pct": 37,
         "zona": "side"
       },
       {
@@ -1101,7 +1110,7 @@
       {
         "n": "Surgical Extraction",
         "mio": 2,
-        "pct": 20,
+        "pct": 17,
         "zona": "side"
       }
     ],
@@ -1126,7 +1135,7 @@
         "n": "Meltdown",
         "mio": 2,
         "campo": 1,
-        "pct": 87,
+        "pct": 88,
         "zona": "side",
         "menor": false
       },
@@ -1134,7 +1143,7 @@
         "n": "Surgical Extraction",
         "mio": 2,
         "campo": 1,
-        "pct": 20,
+        "pct": 17,
         "zona": "side",
         "menor": false
       }
@@ -1142,14 +1151,14 @@
   },
   "sugerencias": [
     "Las listas de Izzet juegan Bloodstained Mire (85% · main) y tu lista no lo lleva.",
-    "Las listas de Izzet juegan Tormod's Crypt (77% · side) y tu lista no lo lleva.",
-    "Las listas de Izzet juegan Mystical Dispute (35% · side) y tu lista no lo lleva.",
-    "Las listas de Izzet juegan Into the Flood Maw (33% · side) y tu lista no lo lleva.",
+    "Las listas de Izzet juegan Tormod's Crypt (80% · side) y tu lista no lo lleva.",
+    "Las listas de Izzet juegan Into the Flood Maw (37% · side) y tu lista no lo lleva.",
+    "Las listas de Izzet juegan Mystical Dispute (37% · side) y tu lista no lo lleva.",
     "Las listas de Izzet juegan Obsidian Charmaw (28% · side) y tu lista no lo lleva.",
     "Expressive Iteration (main): tu 3, el consenso 4.",
     "Consign to Memory (side): tu 4, el consenso 3.",
     "Meltdown (side): tu 2, el consenso 1.",
     "Surgical Extraction (side): tu 2, el consenso 1.",
-    "Llevas Surgical Extraction (side) pero solo el 20% de las listas de Izzet lo juega."
+    "Llevas Surgical Extraction (side) pero solo el 17% de las listas de Izzet lo juega."
   ]
 }
