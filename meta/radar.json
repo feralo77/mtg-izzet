@@ -29,7 +29,7 @@
  "campoDesde": "2026-12-21",
  "campoError": null,
  "campo": {
-  "mazos": 638,
+  "mazos": 640,
   "fuente": "https://mtgtop8.com/format?f=MO&meta=54",
   "arquetipos": [
    {
@@ -210,7 +210,7 @@
    },
    {
     "n": "Other - Combo",
-    "pct": 0.9
+    "pct": 1
    }
   ]
  },
@@ -619,8 +619,8 @@
     "campo": {
      "global": "Dimir Control",
      "pct": 6,
-     "pctPrev": 5,
-     "delta": 1
+     "pctPrev": 6,
+     "delta": 0
     },
     "w": 1,
     "l": 3,
@@ -674,8 +674,8 @@
     "campo": {
      "global": "UrzaTron",
      "pct": 8,
-     "pctPrev": 7,
-     "delta": 1
+     "pctPrev": 8,
+     "delta": 0
     },
     "w": 0,
     "l": 0,
@@ -734,8 +734,8 @@
     "campo": {
      "global": "Creatures Toolbox",
      "pct": 3,
-     "pctPrev": 2,
-     "delta": 1
+     "pctPrev": 3,
+     "delta": 0
     },
     "w": 0,
     "l": 0,
