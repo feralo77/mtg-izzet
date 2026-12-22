@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21",
+ "generado": "2026-12-22",
  "comoFunciona": "Cruza el metajuego global de Modern (mtgtop8), la frecuencia con la que Fer se cruza cada mazo en SUS partidas (registro.csv, solo suyas desde el 15-sep-2026) y su récord con la lista que juega (solo las partidas con la Stock, como el resto del dashboard desde el 16-sep-2026). Si algo sube y el récord es malo, salta la alarma. Lo que NO hace: decidir qué carta responde a qué mazo — eso sale del brainstorm con /mtg-expert. El radar dice cuándo hace falta uno y por qué.",
  "umbrales": {
   "winrateMalo": 45,
@@ -21,15 +21,15 @@
   "cadenciaDias": 4,
   "ultimo": "2026-09-06",
   "proximo": "2026-09-10",
-  "diasDesde": 106,
+  "diasDesde": 107,
   "toca": true
  },
  "hayComparacionCampo": true,
  "campoFresco": true,
- "campoDesde": "2026-12-21",
+ "campoDesde": "2026-12-22",
  "campoError": null,
  "campo": {
-  "mazos": 640,
+  "mazos": 661,
   "fuente": "https://mtgtop8.com/format?f=MO&meta=54",
   "arquetipos": [
    {
@@ -62,7 +62,7 @@
    },
    {
     "n": "Mono Black Aggro",
-    "pct": 0.9
+    "pct": 1
    },
    {
     "n": "Eldrazi Aggro",
@@ -70,11 +70,11 @@
    },
    {
     "n": "Merfolk",
-    "pct": 0.6
+    "pct": 0.8
    },
    {
     "n": "Hollow One",
-    "pct": 0.5
+    "pct": 0.6
    },
    {
     "n": "Simic Birthing Ritual",
@@ -101,19 +101,27 @@
     "pct": 0.2
    },
    {
+    "n": "Mardu Aggro",
+    "pct": 0.2
+   },
+   {
+    "n": "Weenie White",
+    "pct": 0.2
+   },
+   {
     "n": "Other - Aggro",
     "pct": 0.5
    },
    {
     "n": "UrzaTron",
-    "pct": 8
-   },
-   {
-    "n": "Dimir Control",
-    "pct": 6
+    "pct": 7
    },
    {
     "n": "UW Control",
+    "pct": 5
+   },
+   {
+    "n": "Dimir Control",
     "pct": 5
    },
    {
@@ -138,7 +146,7 @@
    },
    {
     "n": "Lantern Control",
-    "pct": 0.3
+    "pct": 0.5
    },
    {
     "n": "Bant Control",
@@ -146,6 +154,10 @@
    },
    {
     "n": "Grixis Control",
+    "pct": 0.2
+   },
+   {
+    "n": "Faeries",
     "pct": 0.2
    },
    {
@@ -157,11 +169,11 @@
     "pct": 5
    },
    {
-    "n": "Instant Reanimator",
-    "pct": 4
+    "n": "Amulet Titan",
+    "pct": 5
    },
    {
-    "n": "Amulet Titan",
+    "n": "Instant Reanimator",
     "pct": 4
    },
    {
@@ -182,10 +194,14 @@
    },
    {
     "n": "Allosaurus Combo",
-    "pct": 0.8
+    "pct": 0.9
    },
    {
     "n": "Valakut",
+    "pct": 0.8
+   },
+   {
+    "n": "Cosmogoyf",
     "pct": 0.8
    },
    {
@@ -193,12 +209,8 @@
     "pct": 0.6
    },
    {
-    "n": "Cosmogoyf",
-    "pct": 0.6
-   },
-   {
     "n": "UB Mill",
-    "pct": 0.5
+    "pct": 0.6
    },
    {
     "n": "Elves",
@@ -610,26 +622,6 @@
   },
   {
    "nivel": "adaptarse",
-   "mazo": "Dimir Frog",
-   "titular": "Dimir Frog: es el 7.3% de tu liga y vas 1-3 (25%)",
-   "porQue": "No es que esté subiendo — es que ya pesa en tu liga y lo pierdes. Merece un plan aunque el metajuego no se mueva.",
-   "datos": {
-    "frecLiga": 7.3,
-    "deltaLiga": 0,
-    "campo": {
-     "global": "Dimir Control",
-     "pct": 6,
-     "pctPrev": 6,
-     "delta": 0
-    },
-    "w": 1,
-    "l": 3,
-    "wr": 25,
-    "n": 4
-   }
-  },
-  {
-   "nivel": "adaptarse",
    "mazo": "Izzet Prowess",
    "titular": "Izzet Prowess: es el 7.3% de tu liga y vas 2-3 (40%)",
    "porQue": "No es que esté subiendo — es que ya pesa en tu liga y lo pierdes. Merece un plan aunque el metajuego no se mueva.",
@@ -650,6 +642,26 @@
   },
   {
    "nivel": "adaptarse",
+   "mazo": "Dimir Frog",
+   "titular": "Dimir Frog: es el 7.3% de tu liga y vas 1-3 (25%)",
+   "porQue": "No es que esté subiendo — es que ya pesa en tu liga y lo pierdes. Merece un plan aunque el metajuego no se mueva.",
+   "datos": {
+    "frecLiga": 7.3,
+    "deltaLiga": 0,
+    "campo": {
+     "global": "Dimir Control",
+     "pct": 5,
+     "pctPrev": 6,
+     "delta": -1
+    },
+    "w": 1,
+    "l": 3,
+    "wr": 25,
+    "n": 4
+   }
+  },
+  {
+   "nivel": "adaptarse",
    "mazo": "Broodscale",
    "titular": "Broodscale: es el 7.3% de tu liga y vas 2-4 (33%)",
    "porQue": "No es que esté subiendo — es que ya pesa en tu liga y lo pierdes. Merece un plan aunque el metajuego no se mueva.",
@@ -666,16 +678,16 @@
   {
    "nivel": "nuevo",
    "mazo": "UrzaTron",
-   "titular": "UrzaTron: 8% del metajuego global y nunca te lo has cruzado",
+   "titular": "UrzaTron: 7% del metajuego global y nunca te lo has cruzado",
    "porQue": "Existe fuera con peso real. Si aparece en la liga, hoy irías a ciegas.",
    "datos": {
     "frecLiga": 0,
     "deltaLiga": null,
     "campo": {
      "global": "UrzaTron",
-     "pct": 8,
+     "pct": 7,
      "pctPrev": 8,
-     "delta": 0
+     "delta": -1
     },
     "w": 0,
     "l": 0,
