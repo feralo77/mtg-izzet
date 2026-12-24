@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23",
+ "generado": "2026-12-24",
  "comoFunciona": "Cruza el metajuego global de Modern (mtgtop8), la frecuencia con la que Fer se cruza cada mazo en SUS partidas (registro.csv, solo suyas desde el 15-sep-2026) y su récord con la lista que juega (solo las partidas con la Stock, como el resto del dashboard desde el 16-sep-2026). Si algo sube y el récord es malo, salta la alarma. Lo que NO hace: decidir qué carta responde a qué mazo — eso sale del brainstorm con /mtg-expert. El radar dice cuándo hace falta uno y por qué.",
  "umbrales": {
   "winrateMalo": 45,
@@ -21,27 +21,27 @@
   "cadenciaDias": 4,
   "ultimo": "2026-09-06",
   "proximo": "2026-09-10",
-  "diasDesde": 108,
+  "diasDesde": 109,
   "toca": true
  },
  "hayComparacionCampo": true,
  "campoFresco": true,
- "campoDesde": "2026-12-23",
+ "campoDesde": "2026-12-24",
  "campoError": null,
  "campo": {
-  "mazos": 612,
+  "mazos": 611,
   "fuente": "https://mtgtop8.com/format?f=MO&meta=54",
   "arquetipos": [
    {
     "n": "Boros Aggro",
-    "pct": 13
+    "pct": 12
    },
    {
     "n": "Affinity",
-    "pct": 8
+    "pct": 9
    },
    {
-    "n": "Rakdos Aggro",
+    "n": "UR Aggro",
     "pct": 5
    },
    {
@@ -49,7 +49,7 @@
     "pct": 5
    },
    {
-    "n": "UR Aggro",
+    "n": "Rakdos Aggro",
     "pct": 5
    },
    {
@@ -65,11 +65,11 @@
     "pct": 1
    },
    {
-    "n": "Merfolk",
+    "n": "Eldrazi Aggro",
     "pct": 0.8
    },
    {
-    "n": "Eldrazi Aggro",
+    "n": "Merfolk",
     "pct": 0.7
    },
    {
@@ -109,8 +109,12 @@
     "pct": 0.2
    },
    {
+    "n": "Selesnya Aggro",
+    "pct": 0.2
+   },
+   {
     "n": "Other - Aggro",
-    "pct": 0.5
+    "pct": 0.3
    },
    {
     "n": "UrzaTron",
@@ -138,7 +142,7 @@
    },
    {
     "n": "Esper Control",
-    "pct": 0.7
+    "pct": 0.5
    },
    {
     "n": "UR Control",
@@ -169,11 +173,11 @@
     "pct": 5
    },
    {
-    "n": "Amulet Titan",
+    "n": "Instant Reanimator",
     "pct": 4
    },
    {
-    "n": "Instant Reanimator",
+    "n": "Amulet Titan",
     "pct": 4
    },
    {
@@ -185,28 +189,28 @@
     "pct": 3
    },
    {
-    "n": "Landless",
-    "pct": 1
-   },
-   {
     "n": "Reanimator",
     "pct": 1
    },
    {
-    "n": "Cosmogoyf",
-    "pct": 0.8
+    "n": "Landless",
+    "pct": 1
    },
    {
     "n": "Allosaurus Combo",
     "pct": 0.8
    },
    {
-    "n": "Valakut",
+    "n": "Cosmogoyf",
     "pct": 0.7
    },
    {
     "n": "UB Mill",
     "pct": 0.7
+   },
+   {
+    "n": "Valakut",
+    "pct": 0.5
    },
    {
     "n": "Creativity",
@@ -631,8 +635,8 @@
     "campo": {
      "global": "Dimir Control",
      "pct": 6,
-     "pctPrev": 5,
-     "delta": 1
+     "pctPrev": 6,
+     "delta": 0
     },
     "w": 1,
     "l": 3,
@@ -706,8 +710,8 @@
     "campo": {
      "global": "Rakdos Aggro",
      "pct": 5,
-     "pctPrev": 6,
-     "delta": -1
+     "pctPrev": 5,
+     "delta": 0
     },
     "w": 0,
     "l": 0,
@@ -726,8 +730,8 @@
     "campo": {
      "global": "4/5c Aggro",
      "pct": 4,
-     "pctPrev": 3,
-     "delta": 1
+     "pctPrev": 4,
+     "delta": 0
     },
     "w": 0,
     "l": 0,
