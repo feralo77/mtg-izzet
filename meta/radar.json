@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26",
+ "generado": "2026-12-27",
  "comoFunciona": "Cruza el metajuego global de Modern (mtgtop8), la frecuencia con la que Fer se cruza cada mazo en SUS partidas (registro.csv, solo suyas desde el 15-sep-2026) y su récord con la lista que juega (solo las partidas con la Stock, como el resto del dashboard desde el 16-sep-2026). Si algo sube y el récord es malo, salta la alarma. Lo que NO hace: decidir qué carta responde a qué mazo — eso sale del brainstorm con /mtg-expert. El radar dice cuándo hace falta uno y por qué.",
  "umbrales": {
   "winrateMalo": 45,
@@ -21,35 +21,31 @@
   "cadenciaDias": 4,
   "ultimo": "2026-09-06",
   "proximo": "2026-09-10",
-  "diasDesde": 111,
+  "diasDesde": 112,
   "toca": true
  },
  "hayComparacionCampo": true,
  "campoFresco": true,
- "campoDesde": "2026-12-26",
+ "campoDesde": "2026-12-27",
  "campoError": null,
  "campo": {
-  "mazos": 600,
+  "mazos": 561,
   "fuente": "https://mtgtop8.com/format?f=MO&meta=54",
   "arquetipos": [
    {
     "n": "Boros Aggro",
-    "pct": 11
+    "pct": 10
    },
    {
     "n": "Affinity",
     "pct": 8
    },
    {
-    "n": "Blink",
+    "n": "UR Aggro",
     "pct": 6
    },
    {
-    "n": "UR Aggro",
-    "pct": 5
-   },
-   {
-    "n": "Rakdos Aggro",
+    "n": "Blink",
     "pct": 5
    },
    {
@@ -57,19 +53,15 @@
     "pct": 4
    },
    {
+    "n": "Rakdos Aggro",
+    "pct": 4
+   },
+   {
     "n": "Red Deck Wins",
     "pct": 2
    },
    {
-    "n": "Merfolk",
-    "pct": 0.7
-   },
-   {
     "n": "Mono Black Aggro",
-    "pct": 0.7
-   },
-   {
-    "n": "Hollow One",
     "pct": 0.7
    },
    {
@@ -77,16 +69,24 @@
     "pct": 0.5
    },
    {
-    "n": "Simic Birthing Ritual",
-    "pct": 0.3
+    "n": "Merfolk",
+    "pct": 0.5
+   },
+   {
+    "n": "Hollow One",
+    "pct": 0.5
    },
    {
     "n": "Weenie White",
-    "pct": 0.3
+    "pct": 0.5
    },
    {
-    "n": "Jeskai Aggro",
-    "pct": 0.2
+    "n": "Jund",
+    "pct": 0.4
+   },
+   {
+    "n": "Simic Birthing Ritual",
+    "pct": 0.4
    },
    {
     "n": "Golgari Aggro",
@@ -94,10 +94,6 @@
    },
    {
     "n": "Abzan Aggro",
-    "pct": 0.2
-   },
-   {
-    "n": "Jund",
     "pct": 0.2
    },
    {
@@ -114,11 +110,11 @@
    },
    {
     "n": "Other - Aggro",
-    "pct": 0.3
+    "pct": 0.4
    },
    {
     "n": "UrzaTron",
-    "pct": 8
+    "pct": 9
    },
    {
     "n": "UW Control",
@@ -137,23 +133,23 @@
     "pct": 1
    },
    {
+    "n": "Lantern Control",
+    "pct": 0.9
+   },
+   {
     "n": "Mono Black Control",
-    "pct": 0.7
+    "pct": 0.5
    },
    {
     "n": "Esper Control",
-    "pct": 0.5
-   },
-   {
-    "n": "Lantern Control",
-    "pct": 0.5
-   },
-   {
-    "n": "UR Control",
-    "pct": 0.3
+    "pct": 0.4
    },
    {
     "n": "Grixis Control",
+    "pct": 0.2
+   },
+   {
+    "n": "UR Control",
     "pct": 0.2
    },
    {
@@ -161,24 +157,28 @@
     "pct": 0.2
    },
    {
+    "n": "4/5c Control",
+    "pct": 0.2
+   },
+   {
     "n": "Other - Control",
-    "pct": 0.8
+    "pct": 1
    },
    {
     "n": "Living End",
-    "pct": 6
-   },
-   {
-    "n": "Instant Reanimator",
-    "pct": 4
+    "pct": 5
    },
    {
     "n": "Amulet Titan",
     "pct": 4
    },
    {
-    "n": "Ruby Storm",
+    "n": "Instant Reanimator",
     "pct": 4
+   },
+   {
+    "n": "Ruby Storm",
+    "pct": 3
    },
    {
     "n": "Creatures Toolbox",
@@ -193,31 +193,31 @@
     "pct": 1
    },
    {
-    "n": "Allosaurus Combo",
-    "pct": 0.8
-   },
-   {
-    "n": "UB Mill",
-    "pct": 0.7
-   },
-   {
     "n": "Cosmogoyf",
-    "pct": 0.7
+    "pct": 0.9
    },
    {
-    "n": "Creativity",
-    "pct": 0.5
+    "n": "Allosaurus Combo",
+    "pct": 0.9
    },
    {
     "n": "Elves",
     "pct": 0.5
    },
    {
-    "n": "Valakut",
-    "pct": 0.3
+    "n": "UB Mill",
+    "pct": 0.4
+   },
+   {
+    "n": "Creativity",
+    "pct": 0.2
    },
    {
     "n": "Hammer Time",
+    "pct": 0.2
+   },
+   {
+    "n": "Valakut",
     "pct": 0.2
    },
    {
@@ -631,8 +631,8 @@
     "campo": {
      "global": "Dimir Control",
      "pct": 7,
-     "pctPrev": 6,
-     "delta": 1
+     "pctPrev": 7,
+     "delta": 0
     },
     "w": 1,
     "l": 3,
@@ -650,9 +650,9 @@
     "deltaLiga": 2.4,
     "campo": {
      "global": "UR Aggro",
-     "pct": 5,
+     "pct": 6,
      "pctPrev": 5,
-     "delta": 0
+     "delta": 1
     },
     "w": 2,
     "l": 3,
@@ -678,36 +678,16 @@
   {
    "nivel": "nuevo",
    "mazo": "UrzaTron",
-   "titular": "UrzaTron: 8% del metajuego global y nunca te lo has cruzado",
+   "titular": "UrzaTron: 9% del metajuego global y nunca te lo has cruzado",
    "porQue": "Existe fuera con peso real. Si aparece en la liga, hoy irías a ciegas.",
    "datos": {
     "frecLiga": 0,
     "deltaLiga": null,
     "campo": {
      "global": "UrzaTron",
-     "pct": 8,
+     "pct": 9,
      "pctPrev": 8,
-     "delta": 0
-    },
-    "w": 0,
-    "l": 0,
-    "wr": null,
-    "n": 0
-   }
-  },
-  {
-   "nivel": "nuevo",
-   "mazo": "Rakdos Aggro",
-   "titular": "Rakdos Aggro: 5% del metajuego global y nunca te lo has cruzado",
-   "porQue": "Existe fuera con peso real. Si aparece en la liga, hoy irías a ciegas.",
-   "datos": {
-    "frecLiga": 0,
-    "deltaLiga": null,
-    "campo": {
-     "global": "Rakdos Aggro",
-     "pct": 5,
-     "pctPrev": 5,
-     "delta": 0
+     "delta": 1
     },
     "w": 0,
     "l": 0,
@@ -728,6 +708,26 @@
      "pct": 4,
      "pctPrev": 4,
      "delta": 0
+    },
+    "w": 0,
+    "l": 0,
+    "wr": null,
+    "n": 0
+   }
+  },
+  {
+   "nivel": "nuevo",
+   "mazo": "Rakdos Aggro",
+   "titular": "Rakdos Aggro: 4% del metajuego global y nunca te lo has cruzado",
+   "porQue": "Existe fuera con peso real. Si aparece en la liga, hoy irías a ciegas.",
+   "datos": {
+    "frecLiga": 0,
+    "deltaLiga": null,
+    "campo": {
+     "global": "Rakdos Aggro",
+     "pct": 4,
+     "pctPrev": 5,
+     "delta": -1
     },
     "w": 0,
     "l": 0,
