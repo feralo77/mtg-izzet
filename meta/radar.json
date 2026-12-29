@@ -603,8 +603,8 @@
     "campo": {
      "global": "Instant Reanimator",
      "pct": 3,
-     "pctPrev": 4,
-     "delta": -1
+     "pctPrev": 3,
+     "delta": 0
     },
     "w": 2,
     "l": 5,
@@ -678,8 +678,8 @@
     "campo": {
      "global": "UrzaTron",
      "pct": 11,
-     "pctPrev": 10,
-     "delta": 1
+     "pctPrev": 11,
+     "delta": 0
     },
     "w": 0,
     "l": 0,
