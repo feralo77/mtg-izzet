@@ -639,8 +639,8 @@
     "campo": {
      "global": "Dimir Control",
      "pct": 6,
-     "pctPrev": 7,
-     "delta": -1
+     "pctPrev": 6,
+     "delta": 0
     },
     "w": 1,
     "l": 3,
@@ -674,8 +674,8 @@
     "campo": {
      "global": "UrzaTron",
      "pct": 12,
-     "pctPrev": 11,
-     "delta": 1
+     "pctPrev": 12,
+     "delta": 0
     },
     "w": 0,
     "l": 0,
@@ -734,8 +734,8 @@
     "campo": {
      "global": "Landless",
      "pct": 3,
-     "pctPrev": 2,
-     "delta": 1
+     "pctPrev": 3,
+     "delta": 0
     },
     "w": 0,
     "l": 0,
