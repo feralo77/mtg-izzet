@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01",
+ "generado": "2027-01-02",
  "comoFunciona": "Cruza el metajuego global de Modern (mtgtop8), la frecuencia con la que Fer se cruza cada mazo en SUS partidas (registro.csv, solo suyas desde el 15-sep-2026) y su récord con la lista que juega (solo las partidas con la Stock, como el resto del dashboard desde el 16-sep-2026). Si algo sube y el récord es malo, salta la alarma. Lo que NO hace: decidir qué carta responde a qué mazo — eso sale del brainstorm con /mtg-expert. El radar dice cuándo hace falta uno y por qué.",
  "umbrales": {
   "winrateMalo": 45,
@@ -21,15 +21,15 @@
   "cadenciaDias": 4,
   "ultimo": "2026-09-06",
   "proximo": "2026-09-10",
-  "diasDesde": 117,
+  "diasDesde": 118,
   "toca": true
  },
  "hayComparacionCampo": true,
  "campoFresco": true,
- "campoDesde": "2027-01-01",
+ "campoDesde": "2027-01-02",
  "campoError": null,
  "campo": {
-  "mazos": 555,
+  "mazos": 516,
   "fuente": "https://mtgtop8.com/format?f=MO&meta=54",
   "arquetipos": [
    {
@@ -50,10 +50,14 @@
    },
    {
     "n": "4/5c Aggro",
-    "pct": 3
+    "pct": 2
    },
    {
     "n": "Rakdos Aggro",
+    "pct": 2
+   },
+   {
+    "n": "Mono Black Aggro",
     "pct": 2
    },
    {
@@ -61,20 +65,16 @@
     "pct": 1
    },
    {
-    "n": "Mono Black Aggro",
-    "pct": 1
-   },
-   {
-    "n": "Eldrazi Aggro",
-    "pct": 0.7
-   },
-   {
     "n": "Weenie White",
-    "pct": 0.7
+    "pct": 0.8
    },
    {
     "n": "Jund",
-    "pct": 0.5
+    "pct": 0.6
+   },
+   {
+    "n": "Eldrazi Aggro",
+    "pct": 0.6
    },
    {
     "n": "Hollow One",
@@ -83,10 +83,6 @@
    {
     "n": "Simic Birthing Ritual",
     "pct": 0.4
-   },
-   {
-    "n": "Abzan Aggro",
-    "pct": 0.2
    },
    {
     "n": "Martyr Life",
@@ -110,19 +106,19 @@
    },
    {
     "n": "Other - Aggro",
-    "pct": 0.7
+    "pct": 0.8
    },
    {
     "n": "UrzaTron",
     "pct": 12
    },
    {
-    "n": "UW Control",
-    "pct": 6
+    "n": "Dimir Control",
+    "pct": 7
    },
    {
-    "n": "Dimir Control",
-    "pct": 6
+    "n": "UW Control",
+    "pct": 7
    },
    {
     "n": "Boros Ponza",
@@ -130,7 +126,7 @@
    },
    {
     "n": "Lantern Control",
-    "pct": 1
+    "pct": 2
    },
    {
     "n": "Eldrazi Ramp",
@@ -138,23 +134,19 @@
    },
    {
     "n": "Mono Black Control",
-    "pct": 0.5
+    "pct": 0.6
    },
    {
     "n": "Esper Control",
-    "pct": 0.5
+    "pct": 0.6
    },
    {
     "n": "4/5c Control",
     "pct": 0.4
    },
    {
-    "n": "UR Control",
-    "pct": 0.2
-   },
-   {
     "n": "Other - Control",
-    "pct": 0.9
+    "pct": 0.6
    },
    {
     "n": "Living End",
@@ -165,19 +157,19 @@
     "pct": 4
    },
    {
-    "n": "Ruby Storm",
-    "pct": 3
-   },
-   {
     "n": "Instant Reanimator",
     "pct": 3
    },
    {
-    "n": "Creatures Toolbox",
+    "n": "Ruby Storm",
     "pct": 3
    },
    {
     "n": "Landless",
+    "pct": 3
+   },
+   {
+    "n": "Creatures Toolbox",
     "pct": 3
    },
    {
@@ -186,15 +178,11 @@
    },
    {
     "n": "Allosaurus Combo",
-    "pct": 0.9
+    "pct": 1
    },
    {
     "n": "Cosmogoyf",
-    "pct": 0.7
-   },
-   {
-    "n": "Valakut",
-    "pct": 0.4
+    "pct": 0.6
    },
    {
     "n": "Elves",
@@ -209,8 +197,12 @@
     "pct": 0.2
    },
    {
+    "n": "Valakut",
+    "pct": 0.2
+   },
+   {
     "n": "Other - Combo",
-    "pct": 0.9
+    "pct": 0.8
    }
   ]
  },
@@ -610,6 +602,26 @@
   },
   {
    "nivel": "adaptarse",
+   "mazo": "Dimir Frog",
+   "titular": "Dimir Frog: es el 7.3% de tu liga y vas 1-3 (25%)",
+   "porQue": "No es que esté subiendo — es que ya pesa en tu liga y lo pierdes. Merece un plan aunque el metajuego no se mueva.",
+   "datos": {
+    "frecLiga": 7.3,
+    "deltaLiga": 0,
+    "campo": {
+     "global": "Dimir Control",
+     "pct": 7,
+     "pctPrev": 6,
+     "delta": 1
+    },
+    "w": 1,
+    "l": 3,
+    "wr": 25,
+    "n": 4
+   }
+  },
+  {
+   "nivel": "adaptarse",
    "mazo": "Izzet Prowess",
    "titular": "Izzet Prowess: es el 7.3% de tu liga y vas 2-3 (40%)",
    "porQue": "No es que esté subiendo — es que ya pesa en tu liga y lo pierdes. Merece un plan aunque el metajuego no se mueva.",
@@ -626,26 +638,6 @@
     "l": 3,
     "wr": 40,
     "n": 5
-   }
-  },
-  {
-   "nivel": "adaptarse",
-   "mazo": "Dimir Frog",
-   "titular": "Dimir Frog: es el 7.3% de tu liga y vas 1-3 (25%)",
-   "porQue": "No es que esté subiendo — es que ya pesa en tu liga y lo pierdes. Merece un plan aunque el metajuego no se mueva.",
-   "datos": {
-    "frecLiga": 7.3,
-    "deltaLiga": 0,
-    "campo": {
-     "global": "Dimir Control",
-     "pct": 6,
-     "pctPrev": 6,
-     "delta": 0
-    },
-    "w": 1,
-    "l": 3,
-    "wr": 25,
-    "n": 4
    }
   },
   {
@@ -685,14 +677,14 @@
   },
   {
    "nivel": "nuevo",
-   "mazo": "4/5c Aggro",
-   "titular": "4/5c Aggro: 3% del metajuego global y nunca te lo has cruzado",
+   "mazo": "Landless",
+   "titular": "Landless: 3% del metajuego global y nunca te lo has cruzado",
    "porQue": "Existe fuera con peso real. Si aparece en la liga, hoy irías a ciegas.",
    "datos": {
     "frecLiga": 0,
     "deltaLiga": null,
     "campo": {
-     "global": "4/5c Aggro",
+     "global": "Landless",
      "pct": 3,
      "pctPrev": 3,
      "delta": 0
@@ -713,26 +705,6 @@
     "deltaLiga": null,
     "campo": {
      "global": "Creatures Toolbox",
-     "pct": 3,
-     "pctPrev": 3,
-     "delta": 0
-    },
-    "w": 0,
-    "l": 0,
-    "wr": null,
-    "n": 0
-   }
-  },
-  {
-   "nivel": "nuevo",
-   "mazo": "Landless",
-   "titular": "Landless: 3% del metajuego global y nunca te lo has cruzado",
-   "porQue": "Existe fuera con peso real. Si aparece en la liga, hoy irías a ciegas.",
-   "datos": {
-    "frecLiga": 0,
-    "deltaLiga": null,
-    "campo": {
-     "global": "Landless",
      "pct": 3,
      "pctPrev": 3,
      "delta": 0
